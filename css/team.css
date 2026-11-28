@@ -1,0 +1,110 @@
+.team-section {
+    background-color: #f4f4fd;
+}
+
+.team-title {
+    margin-bottom: 72px;
+}
+
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 24px;
+}
+
+.team .card {
+    flex-basis: calc((100% - 72px) / 4); /* для 4 карток у ряд з gap: 24px (3 * 24px = 72px) */
+    background-color: #fff;
+    border-radius: 0 0 4px 4px;
+    box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+background: #fff;
+}
+
+.card-txt {
+    padding: 32px 16px;
+    text-align: center;
+}
+
+.team .card h3 {
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #2e2f42;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.team .card p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+    color: #434455;
+    margin-top: 0;
+    margin-bottom: 8px; 
+    
+}
+
+.icon-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #4d5ae5;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    color: #fff;
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+.social-list{
+    display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: row;
+gap: 24px;
+}
+.card .social-link,
+.card .icon-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #4d5ae5;
+  color: #f4f4fd;
+  flex-shrink: 0;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+              color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+              }
+
+.card .social-link:hover,
+.card .social-link:focus,
+.card .icon-circle:hover,
+.card .icon-circle:focus {
+  background-color: #404bbf; 
+  color: #fff;
+  outline: none;
+}
+
+.card .logo-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  fill: currentColor;
+}

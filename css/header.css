@@ -1,0 +1,103 @@
+.header {
+    border-bottom: 1px solid #e7e9fc;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.33333;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #2e2f42;
+    display: inline-flex;
+    align-items: center;
+    margin-right: 76px;
+}
+
+.logo .accent {
+    color: #4d5ae5;
+}
+
+/* Меню навігації */
+.menu-link {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.menu-link a {
+    display: block;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #2e2f42;
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.menu-link a.current {
+    position: relative;
+    color: #404bbf;
+}
+
+.menu-link a.current::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: block;
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background-color: #404bbf;
+}
+
+.menu-link a:hover,
+.menu-link a:focus,
+.menu-link a:active {
+    color: #404bbf;
+}
+
+/* Блок контактів */
+.contact {
+    font-style: normal;
+    margin-left: auto;
+}
+
+.contact ul {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 40px;
+}
+
+.contact a {
+    display: block;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+    transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.contact a:hover,
+.contact a:focus,
+.contact a:active {
+    color: #404bbf;
+}
